@@ -1,0 +1,1 @@
+# konpasu_hari
